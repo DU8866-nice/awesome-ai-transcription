@@ -9,6 +9,7 @@ import datetime as dt
 import json
 import os
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -17,6 +18,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 BATCH = 6
+RETRIES = 4
+RETRY_STATUS = {403, 429, 500, 502, 503, 504}
 
 
 def repos_from_data() -> list[str]:
@@ -31,8 +34,20 @@ def search(query: str, token: str | None) -> dict:
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "awesome-ai-transcription-stats"})
     if token:
         req.add_header("Authorization", f"Bearer {token}")
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.load(resp)
+    for attempt in range(RETRIES + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.HTTPError as err:
+            if err.code not in RETRY_STATUS or attempt == RETRIES:
+                raise
+            wait = int(err.headers.get("Retry-After") or 0) or 10 * 2 ** attempt
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == RETRIES:
+                raise
+            wait = 10 * 2 ** attempt
+        print(f"search failed, retrying in {wait}s (attempt {attempt + 1}/{RETRIES})")
+        time.sleep(wait)
 
 
 def main():
