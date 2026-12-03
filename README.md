@@ -126,6 +126,7 @@ Granola、Otter、飞书妙记的开源替代：录下会议声音，转成文�
 - **[aTrain](https://github.com/aTrainTranscription/aTrain)** · ★ 1.2k · 🔒<br>格拉茨大学研究者开发的离线转写工具，适合访谈和研究录音，自动区分说话人，不上传任何数据。<br><sub>Windows / macOS / Linux · 更新于 2026-12 · AGPL-3.0</sub>
 - **[WhisperSubTranslate](https://github.com/Blue-B/WhisperSubTranslate)** · ★ 871 · 🔒<br>把视频变成多语言字幕：本地用 whisper.cpp 生成字幕，再用下载的离线翻译模型或在线引擎翻译。<br><sub>更新于 2026-11</sub>
 - **[MioSub](https://github.com/corvo007/MioSub)** · ★ 850 · 🀄<br>能读懂上下文的 AI 字幕编辑器：贴链接后自动完成下载、转录、翻译和压制，省去逐句校对机翻。<br><sub>更新于 2026-10 · AGPL-3.0</sub>
+- **[ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber)** · ★ 2 · 🔒<br>Windows 桌面离线转写工具：把会议录音、访谈视频拖进窗口，自动转成文本和 SRT 字幕，内置 Qwen3-ASR 与 faster-whisper 双引擎，中英双语界面。<br><sub>Windows · 更新于 2026-12 · MIT</sub>
 
 <a id="cat-watch"></a>
 ## 看外语视频、玩外语游戏
