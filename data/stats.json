@@ -2,18 +2,18 @@
  "AbhishekBarali/SpeakoFlow": {
   "archived": false,
   "created": "2026-06-17",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-02",
-  "stars": 416
+  "stars": 420
  },
  "Beingpax/VoiceInk": {
   "archived": false,
   "created": "2024-10-20",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
-  "pushed": "2026-12-07",
-  "stars": 7296
+  "pushed": "2026-12-08",
+  "stars": 7361
  },
  "Blue-B/WhisperSubTranslate": {
   "archived": false,
@@ -26,55 +26,55 @@
  "BryceWG/BiBi-Keyboard": {
   "archived": false,
   "created": "2025-10-06",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-07",
-  "stars": 952
+  "pushed": "2026-12-13",
+  "stars": 964
  },
  "Cyletix/CyIME": {
   "archived": false,
   "created": "2026-09-22",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
-  "pushed": "2026-12-05",
-  "stars": 2710
+  "pushed": "2026-12-13",
+  "stars": 3117
  },
  "FluidInference/FluidAudio": {
   "archived": false,
   "created": "2025-06-21",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-01",
-  "stars": 3366
+  "pushed": "2026-12-12",
+  "stars": 3407
  },
  "FrigadeHQ/yogurt": {
   "archived": false,
   "created": "2026-11-10",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 4316
+  "pushed": "2026-12-14",
+  "stars": 4837
  },
  "HD838A/remote-mic-app": {
   "archived": false,
   "created": "2026-07-22",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
-  "pushed": "2026-12-07",
-  "stars": 3273
+  "pushed": "2026-12-14",
+  "stars": 3316
  },
  "HaujetZhao/CapsWriter-Offline": {
   "archived": false,
   "created": "2023-05-28",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-09-14",
-  "stars": 7209
+  "stars": 7242
  },
  "HiMeditator/auto-caption": {
   "archived": false,
   "created": "2025-05-11",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-10-14",
   "stars": 610
@@ -82,287 +82,287 @@
  "KorenKrita/simul-subtitle": {
   "archived": false,
   "created": "2026-10-11",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-10-21",
-  "stars": 143
+  "stars": 153
  },
  "MahmoudAshraf97/whisper-diarization": {
   "archived": false,
   "created": "2023-01-25",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "BSD-2-Clause",
   "pushed": "2026-08-15",
-  "stars": 5678
+  "stars": 5677
  },
  "Mentra-Community/MentraOS": {
   "archived": false,
   "created": "2023-08-12",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-07",
-  "stars": 2483
+  "pushed": "2026-12-14",
+  "stars": 2492
  },
  "Muesli-HQ/muesli": {
   "archived": false,
   "created": "2026-03-05",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 1701
+  "pushed": "2026-12-14",
+  "stars": 1749
  },
  "Nomily-Ai/nomily-app": {
   "archived": false,
   "created": "2026-08-05",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
-  "pushed": "2026-11-19",
-  "stars": 1015
+  "pushed": "2026-12-14",
+  "stars": 1018
  },
  "Notely-Voice/NotelyVoice": {
   "archived": false,
   "created": "2024-10-20",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
-  "pushed": "2026-11-12",
-  "stars": 836
+  "pushed": "2026-12-11",
+  "stars": 843
  },
  "OpenMOSS/MOSS-Transcribe-Diarize": {
   "archived": false,
   "created": "2026-05-13",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-10-21",
-  "stars": 2326
+  "stars": 2341
  },
  "OpenWhispr/openwhispr": {
   "archived": false,
   "created": "2025-06-19",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 12727
+  "pushed": "2026-12-14",
+  "stars": 13366
  },
  "QuentinFuxa/WhisperLiveKit": {
   "archived": false,
   "created": "2024-12-19",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-05",
-  "stars": 11339
+  "pushed": "2026-12-14",
+  "stars": 11455
  },
  "QwenAudio/Fun-ASR": {
   "archived": false,
   "created": "2025-12-15",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-02",
-  "stars": 1626
+  "pushed": "2026-12-14",
+  "stars": 1633
  },
  "QwenAudio/SenseVoice": {
   "archived": false,
   "created": "2024-07-03",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-02",
-  "stars": 9891
+  "pushed": "2026-12-14",
+  "stars": 9925
  },
  "QwenLM/Qwen3-ASR": {
   "archived": false,
   "created": "2026-01-28",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-06-26",
-  "stars": 3989
+  "stars": 4033
  },
  "SYSTRAN/faster-whisper": {
   "archived": false,
   "created": "2023-02-11",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-11-25",
-  "stars": 27311
+  "stars": 27502
  },
  "SakiRinn/LiveCaptions-Translator": {
   "archived": false,
   "created": "2024-09-13",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-08-17",
-  "stars": 4196
+  "stars": 4239
  },
  "Starmel/OpenSuperWhisper": {
   "archived": false,
   "created": "2025-02-06",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-11-24",
-  "stars": 3189
+  "pushed": "2026-12-08",
+  "stars": 3194
  },
  "TheDeathDragon/LiveTranslate": {
   "archived": false,
   "created": "2026-03-15",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-08-17",
-  "stars": 945
+  "pushed": "2026-12-14",
+  "stars": 954
  },
  "TypeWhisper/typewhisper-mac": {
   "archived": false,
   "created": "2026-02-12",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
-  "pushed": "2026-12-07",
-  "stars": 1960
+  "pushed": "2026-12-14",
+  "stars": 1981
  },
  "VocaHQ/vocalinux": {
   "archived": false,
   "created": "2025-04-12",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "AGPL-3.0",
-  "pushed": "2026-12-07",
-  "stars": 1069
+  "pushed": "2026-12-13",
+  "stars": 1080
  },
  "Zackriya-Solutions/meetily": {
   "archived": false,
   "created": "2024-12-26",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-03",
-  "stars": 33327
+  "pushed": "2026-12-08",
+  "stars": 33496
  },
  "aTrainTranscription/aTrain": {
   "archived": false,
   "created": "2023-10-03",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "AGPL-3.0",
-  "pushed": "2026-12-07",
-  "stars": 1246
+  "pushed": "2026-12-14",
+  "stars": 1247
  },
  "abb128/LiveCaptions": {
   "archived": false,
   "created": "2022-11-30",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
   "pushed": "2025-02-27",
-  "stars": 1816
+  "stars": 1817
  },
  "amicalhq/amical": {
   "archived": false,
   "created": "2025-05-08",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-05",
-  "stars": 1675
+  "pushed": "2026-12-11",
+  "stars": 1721
  },
  "buxuku/SmartSub": {
   "archived": false,
   "created": "2024-05-21",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-11-25",
-  "stars": 6277
+  "pushed": "2026-12-10",
+  "stars": 6337
  },
  "chidiwilliams/buzz": {
   "archived": false,
   "created": "2022-09-24",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-06",
-  "stars": 23347
+  "pushed": "2026-12-14",
+  "stars": 23477
  },
  "ciddwd/overlay-translator": {
   "archived": false,
   "created": "2026-06-22",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-11-30",
-  "stars": 1511
+  "stars": 1562
  },
  "cjpais/Handy": {
   "archived": false,
   "created": "2025-02-13",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-06",
-  "stars": 41652
+  "pushed": "2026-12-09",
+  "stars": 42544
  },
  "collabora/WhisperLive": {
   "archived": false,
   "created": "2023-05-04",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-03",
-  "stars": 4373
+  "pushed": "2026-12-12",
+  "stars": 4378
  },
  "corvo007/MioSub": {
   "archived": false,
   "created": "2025-11-22",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "AGPL-3.0",
-  "pushed": "2026-10-20",
-  "stars": 851
+  "pushed": "2026-12-09",
+  "stars": 852
  },
  "crosswk/SayIt": {
   "archived": false,
   "created": "2026-05-09",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "AGPL-3.0",
   "pushed": "2026-12-01",
-  "stars": 524
+  "stars": 539
  },
  "fastrepl/anarlog": {
   "archived": false,
   "created": "2024-12-09",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 10086
+  "pushed": "2026-12-14",
+  "stars": 10145
  },
  "franklioxygen/v2s": {
   "archived": false,
   "created": "2026-03-17",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": null,
-  "pushed": "2026-11-26",
-  "stars": 528
+  "pushed": "2026-12-09",
+  "stars": 531
  },
  "ggml-org/whisper.cpp": {
   "archived": false,
   "created": "2022-09-25",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 55975
+  "pushed": "2026-12-11",
+  "stars": 56182
  },
  "goodroot/hyprwhspr": {
   "archived": false,
   "created": "2025-08-27",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-01",
-  "stars": 1292
+  "pushed": "2026-12-08",
+  "stars": 1297
  },
  "harry0703/AudioNotes": {
   "archived": false,
   "created": "2024-07-19",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-08-19",
-  "stars": 2581
+  "stars": 2586
  },
  "impossibleG/phorminx": {
   "archived": false,
   "created": "2026-09-15",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-11-30",
+  "pushed": "2026-12-11",
   "stars": 116
  },
  "infiniV/VoiceFlow": {
   "archived": false,
   "created": "2025-12-13",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-06-21",
   "stars": 440
@@ -370,71 +370,71 @@
  "joewongjc/type4me": {
   "archived": false,
   "created": "2026-03-22",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-03",
-  "stars": 1593
+  "pushed": "2026-12-11",
+  "stars": 1603
  },
  "k2-fsa/sherpa-onnx": {
   "archived": false,
   "created": "2022-09-01",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-07",
-  "stars": 16481
+  "pushed": "2026-12-14",
+  "stars": 16618
  },
  "m-bain/whisperX": {
   "archived": false,
   "created": "2022-12-09",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "BSD-2-Clause",
   "pushed": "2026-11-21",
-  "stars": 26564
+  "stars": 26806
  },
  "modelscope/FunASR": {
   "archived": false,
   "created": "2022-11-24",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 21235
+  "pushed": "2026-12-14",
+  "stars": 21309
  },
  "modelscope/FunClip": {
   "archived": false,
   "created": "2023-05-17",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-06",
-  "stars": 6679
+  "pushed": "2026-12-14",
+  "stars": 6703
  },
  "moona3k/macparakeet": {
   "archived": false,
   "created": "2026-02-10",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-12-04",
-  "stars": 832
+  "stars": 843
  },
  "nexmoe/DayBee": {
   "archived": false,
   "created": "2026-02-01",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": null,
   "pushed": "2026-10-25",
-  "stars": 435
+  "stars": 437
  },
  "niyongsheng/AudioScript": {
   "archived": false,
   "created": "2026-10-14",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-11-29",
-  "stars": 505
+  "pushed": "2026-12-11",
+  "stars": 525
  },
  "oboroge0/hayamimi": {
   "archived": false,
   "created": "2026-08-25",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-09-17",
   "stars": 469
@@ -442,121 +442,121 @@
  "openai/whisper": {
   "archived": false,
   "created": "2022-09-16",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-08-31",
-  "stars": 114390
+  "stars": 114719
  },
  "opennookorg/betterwispr": {
   "archived": false,
   "created": "2026-10-07",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-12-07",
-  "stars": 560
+  "stars": 566
  },
  "peteonrails/voxtype": {
   "archived": false,
   "created": "2025-11-28",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-04",
-  "stars": 1868
+  "pushed": "2026-12-07",
+  "stars": 1898
  },
  "pyannote/pyannote-audio": {
   "archived": false,
   "created": "2016-03-07",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-03",
-  "stars": 10881
+  "stars": 10907
  },
  "ramjke/Translumo": {
   "archived": false,
   "created": "2023-06-16",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-09-22",
-  "stars": 5971
+  "pushed": "2026-12-11",
+  "stars": 5985
  },
  "silverstein/minutes": {
   "archived": false,
   "created": "2026-03-18",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 1640
+  "pushed": "2026-12-14",
+  "stars": 1653
  },
  "tancheng33/tingo": {
   "archived": false,
   "created": "2026-11-03",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 53
+  "pushed": "2026-12-14",
+  "stars": 54
  },
  "thewh1teagle/vibe": {
   "archived": false,
   "created": "2024-01-08",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
   "pushed": "2026-12-01",
-  "stars": 8335
+  "stars": 8430
  },
  "tover0314-w/opentypeless": {
   "archived": false,
   "created": "2026-02-26",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-04",
-  "stars": 721
+  "pushed": "2026-12-13",
+  "stars": 735
  },
  "umlx5h/LLPlayer": {
   "archived": false,
   "created": "2025-01-31",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "GPL-3.0",
   "pushed": "2026-11-05",
-  "stars": 4861
+  "stars": 4890
  },
  "voquill/voquill": {
   "archived": false,
   "created": "2025-09-23",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2026-12-07",
-  "stars": 1039
+  "stars": 1043
  },
  "wq2012/awesome-diarization": {
   "archived": false,
   "created": "2019-01-19",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
   "pushed": "2026-10-26",
-  "stars": 1916
+  "stars": 1918
  },
  "wquguru/cicada": {
   "archived": false,
   "created": "2026-11-01",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "Apache-2.0",
-  "pushed": "2026-12-05",
-  "stars": 4308
+  "pushed": "2026-12-12",
+  "stars": 4600
  },
  "yan5xu/ququ": {
   "archived": false,
   "created": "2025-09-20",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "NOASSERTION",
   "pushed": "2025-10-08",
-  "stars": 2291
+  "stars": 2292
  },
  "yuxino/Mimi": {
   "archived": false,
   "created": "2026-07-22",
-  "fetched": "2026-12-07",
+  "fetched": "2026-12-14",
   "license": "MIT",
-  "pushed": "2026-12-07",
-  "stars": 1129
+  "pushed": "2026-12-13",
+  "stars": 1171
  }
 }
