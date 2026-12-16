@@ -12,7 +12,7 @@
 
 这份清单按用途整理这些工具，标明每个工具支持什么系统、能不能完全本地运行、要不要自备 API Key，以及是否中文友好。
 
-收录 69 个项目 · 数据更新于 2026-12-14
+收录 70 个项目 · 数据更新于 2026-12-16
 
 ## 目录
 
@@ -21,7 +21,7 @@
 - [实时字幕与同声传译](#cat-live)（10）
 - [AI 会议纪要](#cat-meetings)（10）
 - [语音输入：说话代替打字](#cat-dictation)（18）
-- [录音、音视频转文字和字幕生成](#cat-files)（8）
+- [录音、音视频转文字和字幕生成](#cat-files)（9）
 - [看外语视频、玩外语游戏](#cat-watch)（3）
 - [手机和智能眼镜](#cat-mobile)（5）
 - [模型与引擎（开发者）](#cat-engines)（15）
@@ -126,6 +126,7 @@ Granola、Otter、飞书妙记的开源替代：录下会议声音，转成文�
 - **[aTrain](https://github.com/aTrainTranscription/aTrain)** · ★ 1.2k · 🔒<br>格拉茨大学研究者开发的离线转写工具，适合访谈和研究录音，自动区分说话人，不上传任何数据。<br><sub>Windows / macOS / Linux · 更新于 2026-12 · AGPL-3.0</sub>
 - **[WhisperSubTranslate](https://github.com/Blue-B/WhisperSubTranslate)** · ★ 873 · 🔒<br>把视频变成多语言字幕：本地用 whisper.cpp 生成字幕，再用下载的离线翻译模型或在线引擎翻译。<br><sub>更新于 2026-12</sub>
 - **[MioSub](https://github.com/corvo007/MioSub)** · ★ 852 · 🀄<br>能读懂上下文的 AI 字幕编辑器：贴链接后自动完成下载、转录、翻译和压制，省去逐句校对机翻。<br><sub>更新于 2026-12 · AGPL-3.0</sub>
+- **[knovum](https://github.com/madebyzan/knovum)** · ★ 220 · 🔒 🀄<br>本地优先的知识工作台，录音和视频在本机转写并区分说话人，扫描件本地 OCR，问答里每段结论都带出处，能点回原文那一页、那一段或录音的那一秒。<br><sub>Windows / macOS · 更新于 2026-12 · MIT</sub><br><sub>💡 问答要自己配模型，接本地 Ollama 可全程本机；正式构建默认每天发一次匿名启动统计，可在设置里的 About 关掉</sub>
 
 <a id="cat-watch"></a>
 ## 看外语视频、玩外语游戏

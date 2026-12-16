@@ -275,6 +275,15 @@ categories:
         en: "A context-aware AI subtitle editor that downloads, transcribes, translates and burns in subtitles from a link, so you don't proofread machine translation line by line."
         cn: true
 
+      - repo: madebyzan/knovum
+        zh: "本地优先的知识工作台，录音和视频在本机转写并区分说话人，扫描件本地 OCR，问答里每段结论都带出处，能点回原文那一页、那一段或录音的那一秒。"
+        en: "A local-first knowledge workspace that transcribes recordings and video on your machine with speaker diarization, OCRs scans locally, and answers questions with citations that jump back to the source page, paragraph or audio timestamp."
+        os: [win, mac]
+        offline: true
+        cn: true
+        note_zh: "问答要自己配模型，接本地 Ollama 可全程本机；正式构建默认每天发一次匿名启动统计，可在设置里的 About 关掉"
+        note_en: "Answers need a model you configure, and a local Ollama endpoint keeps them on device; release builds send one anonymous app-start event per day unless switched off in Settings under About"
+
   - id: watch
     zh: "看外语视频、玩外语游戏"
     en: "Watch foreign videos and play foreign games"
