@@ -12,7 +12,7 @@ Online classes, meetings, foreign-language streams and writing all depend on tur
 
 This list sorts these tools by task and shows, for each one, the systems it supports, whether it runs fully local, whether it needs your own API key and whether it is Chinese-friendly.
 
-69 projects · data refreshed 2026-12-14
+70 projects · data refreshed 2026-12-16
 
 ## Contents
 
@@ -21,7 +21,7 @@ This list sorts these tools by task and shows, for each one, the systems it supp
 - [Live captions and interpreting](#cat-live) (10)
 - [AI meeting notes](#cat-meetings) (10)
 - [Dictation: speak instead of typing](#cat-dictation) (18)
-- [Transcribe recordings and make subtitles](#cat-files) (8)
+- [Transcribe recordings and make subtitles](#cat-files) (9)
 - [Watch foreign videos and play foreign games](#cat-watch) (3)
 - [Phones and smart glasses](#cat-mobile) (5)
 - [Models and engines (for developers)](#cat-engines) (15)
@@ -126,6 +126,7 @@ Turn lecture recordings, interviews, podcasts and videos into transcripts or sub
 - **[aTrain](https://github.com/aTrainTranscription/aTrain)** · ★ 1.2k · 🔒<br>An offline transcription tool from University of Graz researchers for interviews and research recordings, with speaker labels and no uploads.<br><sub>Windows / macOS / Linux · updated 2026-12 · AGPL-3.0</sub>
 - **[WhisperSubTranslate](https://github.com/Blue-B/WhisperSubTranslate)** · ★ 873 · 🔒<br>Turns any video into multilingual subtitles locally: whisper.cpp makes the SRT, then a downloaded offline model or an online engine translates it.<br><sub>updated 2026-12</sub>
 - **[MioSub](https://github.com/corvo007/MioSub)** · ★ 852 · 🀄<br>A context-aware AI subtitle editor that downloads, transcribes, translates and burns in subtitles from a link, so you don't proofread machine translation line by line.<br><sub>updated 2026-12 · AGPL-3.0</sub>
+- **[knovum](https://github.com/madebyzan/knovum)** · ★ 220 · 🔒 🀄<br>A local-first knowledge workspace that transcribes recordings and video on your machine with speaker diarization, OCRs scans locally, and answers questions with citations that jump back to the source page, paragraph or audio timestamp.<br><sub>Windows / macOS · updated 2026-12 · MIT</sub><br><sub>💡 Answers need a model you configure, and a local Ollama endpoint keeps them on device; release builds send one anonymous app-start event per day unless switched off in Settings under About</sub>
 
 <a id="cat-watch"></a>
 ## Watch foreign videos and play foreign games

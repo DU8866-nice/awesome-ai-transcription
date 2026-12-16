@@ -160,6 +160,10 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | os | flags (o
 - https://github.com/corvo007/MioSub | stars=852 | pushed=2026-12-09 | os=- | flags=cn
   - 能读懂上下文的 AI 字幕编辑器：贴链接后自动完成下载、转录、翻译和压制，省去逐句校对机翻。
   - A context-aware AI subtitle editor that downloads, transcribes, translates and burns in subtitles from a link, so you don't proofread machine translation line by line.
+- https://github.com/madebyzan/knovum | stars=220 | pushed=2026-12-16 | os=win,mac | flags=offline,cn
+  - 本地优先的知识工作台，录音和视频在本机转写并区分说话人，扫描件本地 OCR，问答里每段结论都带出处，能点回原文那一页、那一段或录音的那一秒。
+  - A local-first knowledge workspace that transcribes recordings and video on your machine with speaker diarization, OCRs scans locally, and answers questions with citations that jump back to the source page, paragraph or audio timestamp.
+  - caveat: Answers need a model you configure, and a local Ollama endpoint keeps them on device; release builds send one anonymous app-start event per day unless switched off in Settings under About
 
 ## 看外语视频、玩外语游戏 / Watch foreign videos and play foreign games
 

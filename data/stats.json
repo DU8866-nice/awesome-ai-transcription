@@ -391,6 +391,14 @@
   "pushed": "2026-11-21",
   "stars": 26806
  },
+ "madebyzan/knovum": {
+  "archived": false,
+  "created": "2026-09-09",
+  "fetched": "2026-12-16",
+  "license": "MIT",
+  "pushed": "2026-12-16",
+  "stars": 220
+ },
  "modelscope/FunASR": {
   "archived": false,
   "created": "2022-11-24",
